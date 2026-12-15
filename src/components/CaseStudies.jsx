@@ -69,6 +69,15 @@ function CaseStudies() {
       description: 'Built a modern, responsive portfolio website using React and Vite with smooth animations, interactive UI, and dynamic routing to showcase projects and skills.',
       image: '/44.png',
       buttonColor: '#00bcd4'
+    },
+    {
+      id: 'project-pra-constructions',
+      category: 'Web Development',
+      categoryColor: '#00bcd4',
+      title: 'Pra Constructions Website (2026)',
+      description: 'Designed and developed a professional business website for Pra Constructions, showcasing its construction services, projects, company information and contact details.',
+      image: '/praconstructions.png',
+      buttonColor: '#00bcd4'
     }
   ]
 

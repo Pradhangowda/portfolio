@@ -169,6 +169,11 @@
   transform: scale(1.05);
 }
 
+#project-pra-constructions .case-study-image img {
+  object-position: left center;
+  transform-origin: left center;
+}
+
 @media (max-width: 900px) {
   .case-study-item,
   .case-study-item.reverse {

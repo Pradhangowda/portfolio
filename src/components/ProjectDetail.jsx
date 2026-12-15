@@ -116,6 +116,30 @@ function ProjectDetail() {
         challenges: 'Implementing smooth scroll-triggered animations, managing navigation state across routes, and ensuring responsive design across all sections.',
         outcome: 'Created a fully functional, visually appealing portfolio website with excellent user experience, smooth animations, and professional presentation of skills and projects.'
       }
+    },
+    'project-pra-constructions': {
+      category: 'Web Development',
+      categoryColor: '#00bcd4',
+      title: 'Pra Constructions Website (2026)',
+      description: 'Designed and developed a professional business website for Pra Constructions, showcasing its construction services, projects, company information and contact details.',
+      image: '/praconstructions.png',
+      liveUrl: 'https://www.praconstructions.com',
+      details: {
+        overview: 'Developed a professional website for Pra Constructions to establish its online presence and showcase its construction services, completed projects and business information. The website provides visitors with an easy way to explore services and connect with the company.',
+        technologies: ['React', 'Vite', 'Tailwind CSS', 'React Router', 'Framer Motion', 'Lucide React', 'React Helmet Async'],
+        features: [
+          'Professional and modern website design',
+          'Dedicated sections for company information and founders',
+          'Detailed construction services showcase',
+          'Project portfolio with project descriptions and images',
+          'Residential and commercial construction information',
+          'Service enquiry and contact sections',
+          'Direct contact and communication options',
+          'Responsive layout for mobile and desktop users'
+        ],
+        challenges: 'Organising multiple construction services and project details into a clear and user-friendly website while maintaining a professional design and easy navigation across different devices.',
+        outcome: 'Successfully developed and deployed the official Pra Constructions website, providing the company with a professional online presence and a platform to showcase its services, projects and business information.'
+      }
     }
   }
 
@@ -157,6 +181,16 @@ function ProjectDetail() {
           </span>
           <h1 className="project-title">{project.title}</h1>
           <p className="project-description">{project.description}</p>
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-live-button"
+            >
+              Visit Live Website <i className="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          )}
         </div>
 
         <div className="project-image-container">
