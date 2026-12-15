@@ -48,6 +48,12 @@ function AboutMe() {
       institution: 'PES University',
       degree: 'B TECH - Electronics and Communication Engineering',
       year: '2022-2026'
+    },
+    {
+      id: 4,
+      institution: 'RV University',
+      degree: 'MBA - Master of Business Administration',
+      year: '2026 - Present'
     }
   ]
 
@@ -78,23 +84,21 @@ function AboutMe() {
         <h2 className="about-title">About Me</h2>
         <div ref={contentRef} className="about-content">
           <p className="about-text">
-            I am a highly motivated Electronics and Communication Engineering student from 
-            PES University with a strong background in hardware-software integration and 
-            practical project development.
+            I am an MBA student at RV University with a background in Electronics and 
+            Communication Engineering from PES University. I have a strong interest in 
+            technology, business, and practical problem-solving.
           </p>
           <p className="about-text">
-            I have hands-on experience in building drones, robotic mechanisms, and 
-            automation-based systems. As a frontend developer, I create responsive and 
-            interactive web interfaces using HTML, CSS, JavaScript, and React. I enjoy building 
-            practical solutions that bridge hardware and software, from FPGA-based security 
-            systems to automated plant watering systems. Additionally, I have learned 
-            AutoCAD 2D/3D mechanical design as an extra skill.
+            I have hands-on experience in website development using React, HTML, CSS, and 
+            JavaScript through my internship at Inventech. I have also completed an internship 
+            at Bharat Electronics Limited (BEL), gaining exposure to manufacturing processes 
+            and quality testing. Along with this, I have worked on projects involving 
+            FPGA-based security systems, robotic mechanisms, drones, and automation.
           </p>
           <p className="about-text">
-            My journey in engineering has been driven by curiosity and hands-on learning. 
-            I have participated in multiple hackathons and built projects ranging from 
-            robotic hands to drones, constantly pushing myself to explore new technologies 
-            and solve real-world problems.
+            My journey has been driven by curiosity and continuous learning. I enjoy exploring 
+            new technologies, participating in hackathons, working with teams, and developing 
+            practical solutions to real-world challenges.
           </p>
         </div>
 
