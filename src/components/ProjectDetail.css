@@ -246,6 +246,19 @@
   }
 }
 
+@media (max-width: 600px) {
+  .project-image-container {
+    height: auto;
+    background: #0a0a0a;
+  }
+
+  .project-main-image {
+    height: auto;
+    display: block;
+    object-fit: contain;
+  }
+}
+
 @media (max-width: 480px) {
   .project-title {
     font-size: 26px;
@@ -257,7 +270,7 @@
   }
 
   .project-image-container {
-    height: 220px;
+    height: auto;
     margin-bottom: 32px;
   }
 

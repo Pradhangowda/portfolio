@@ -223,7 +223,13 @@
   }
 
   .case-study-image {
-    height: 200px;
+    height: auto;
+  }
+
+  .case-study-image img {
+    height: auto;
+    display: block;
+    object-fit: contain;
   }
 
   .case-study-button {
