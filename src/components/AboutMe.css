@@ -126,7 +126,7 @@
   left: 0;
   top: 9px;
   width: 2px;
-  height: calc(100% - 70px);
+  height: var(--line-height, calc(100% - 70px));
   background: #4caf50;
 }
 
@@ -148,7 +148,7 @@
     top: 4px;
   }
   100% {
-    top: calc(100% - 72px);
+    top: var(--dot-end, calc(100% - 72px));
   }
 }
 
@@ -239,19 +239,6 @@
 
   .simple-timeline {
     gap: 20px;
-  }
-
-  .simple-timeline::before {
-    height: calc(100% - 90px);
-  }
-
-  @keyframes moveDot {
-    0% {
-      top: 4px;
-    }
-    100% {
-      top: calc(100% - 90px);
-    }
   }
 
   .simple-institution {

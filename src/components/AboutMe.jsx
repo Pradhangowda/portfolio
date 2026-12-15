@@ -28,7 +28,26 @@ function AboutMe() {
     if (educationRef.current) observer.observe(educationRef.current)
     if (experienceRef.current) observer.observe(experienceRef.current)
 
-    return () => observer.disconnect()
+    // Keep the timeline line and moving dot aligned with the last item's ring,
+    // regardless of text wrapping or viewport size.
+    const updateTimelineAlignment = () => {
+      [educationRef.current, experienceRef.current].forEach((timeline) => {
+        if (!timeline) return
+        const items = timeline.querySelectorAll('.simple-timeline-item')
+        const lastItem = items[items.length - 1]
+        if (!lastItem) return
+        timeline.style.setProperty('--line-height', `${lastItem.offsetTop}px`)
+        timeline.style.setProperty('--dot-end', `${lastItem.offsetTop + 4}px`)
+      })
+    }
+
+    updateTimelineAlignment()
+    window.addEventListener('resize', updateTimelineAlignment)
+
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('resize', updateTimelineAlignment)
+    }
   }, [])
   const education = [
     {
