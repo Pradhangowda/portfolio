@@ -153,3 +153,9 @@
     transform: rotate(45deg) translate(-5px, -6px);
   }
 }
+
+@media (max-width: 600px) {
+  .nav-container {
+    justify-content: center;
+  }
+}
