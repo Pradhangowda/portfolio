@@ -167,7 +167,31 @@
   font-weight: bold;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
+  .project-detail {
+    padding: 24px 0 60px 0;
+  }
+
+  .project-detail-container {
+    width: 92%;
+  }
+
+  .back-button-fixed {
+    position: static;
+    margin: 0 0 24px 4%;
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+
+  .back-button-fixed:hover {
+    transform: none;
+  }
+
+  .project-header {
+    margin-bottom: 28px;
+  }
+
   .project-title {
     font-size: 32px;
   }
@@ -178,15 +202,52 @@
 
   .project-image-container {
     height: 300px;
+    margin-bottom: 40px;
+  }
+
+  .project-content {
+    gap: 32px;
   }
 
   .project-section h2 {
     font-size: 24px;
+    margin-bottom: 16px;
   }
 
   .project-section p,
   .tech-list li,
   .features-list li {
     font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-title {
+    font-size: 26px;
+    margin-bottom: 14px;
+  }
+
+  .project-description {
+    font-size: 16px;
+  }
+
+  .project-image-container {
+    height: 220px;
+    margin-bottom: 32px;
+  }
+
+  .project-section h2 {
+    font-size: 21px;
+  }
+
+  .project-section p,
+  .tech-list li,
+  .features-list li {
+    font-size: 15px;
+  }
+
+  .tech-list li,
+  .features-list li {
+    padding-left: 24px;
   }
 }

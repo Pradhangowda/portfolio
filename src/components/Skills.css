@@ -155,6 +155,26 @@
   left: 0;
 }
 
+@media (max-width: 768px) {
+  .skills-container {
+    width: 92%;
+  }
+
+  .skills-section {
+    margin-bottom: 48px;
+  }
+
+  .skills-title {
+    font-size: 32px;
+    margin-bottom: 32px;
+  }
+
+  .skill-card,
+  .hackathon-card {
+    padding: 28px;
+  }
+}
+
 @media (max-width: 600px) {
   .skills {
     padding: 60px 0;
@@ -182,5 +202,9 @@
   .skill-list li,
   .hackathon-list li {
     font-size: 14px;
+  }
+
+  .hackathon-list li {
+    line-height: 1.7;
   }
 }

@@ -173,11 +173,13 @@
   .case-study-item,
   .case-study-item.reverse {
     flex-direction: column;
+    gap: 0;
   }
 
   .case-study-image {
-    width: 100%;
+    width: calc(100% - 32px);
     height: 250px;
+    margin: 0 16px 16px 16px;
   }
 
   .case-study-content {
@@ -194,8 +196,16 @@
     padding: 60px 0;
   }
 
+  .case-studies-header {
+    margin-bottom: 40px;
+  }
+
+  .case-studies-list {
+    gap: 40px;
+  }
+
   .case-study-content {
-    padding: 24px;
+    padding: 24px 20px;
   }
 
   .case-study-title {
@@ -204,5 +214,14 @@
 
   .case-study-description {
     font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .case-study-image {
+    height: 200px;
+  }
+
+  .case-study-button {
+    padding: 10px 20px;
   }
 }

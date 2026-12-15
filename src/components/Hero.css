@@ -1,5 +1,6 @@
 .hero {
   min-height: 100vh;
+  min-height: 100svh;
   background: #0a0a0a;
   display: flex;
   align-items: center;
@@ -148,14 +149,31 @@
 }
 
 @media (max-width: 900px) {
+  .hero {
+    padding-top: 110px;
+  }
+
+  .hero-container {
+    padding: 30px 0;
+  }
+
   .hero-content {
     flex-direction: column-reverse;
     text-align: center;
-    gap: 40px;
+    gap: 32px;
+    margin-bottom: 48px;
+  }
+
+  .hero-text {
+    max-width: 100%;
   }
 
   .hero-title {
     font-size: 40px;
+  }
+
+  .social-icons {
+    justify-content: center;
   }
 
   .hero-image {
@@ -167,14 +185,66 @@
     height: 250px;
   }
 
+  .categories-section {
+    text-align: center;
+  }
+
+  .categories-list {
+    justify-content: center;
+    gap: 16px;
+  }
+
   .companies-logos {
     justify-content: center;
   }
 }
 
 @media (max-width: 600px) {
+  .hero {
+    padding-top: 96px;
+  }
+
+  .hero-container {
+    padding: 20px 0;
+  }
+
+  .hero-content {
+    gap: 24px;
+    margin-bottom: 36px;
+  }
+
+  .hero-greeting {
+    font-size: 18px;
+  }
+
   .hero-title {
     font-size: 32px;
+    margin-bottom: 24px;
+  }
+
+  .social-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+  }
+
+  .image-wrapper {
+    width: 200px;
+    height: 200px;
+  }
+
+  .categories-label {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+
+  .categories-list {
+    gap: 12px;
+  }
+
+  .category-item {
+    font-size: 14px;
+    padding: 8px 12px;
   }
 
   .hero-description {

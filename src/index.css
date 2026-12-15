@@ -15,6 +15,8 @@ body {
   min-height: 100vh;
   background: #0a0a0a;
   cursor: grab;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
 }
 
 #root {
@@ -24,6 +26,11 @@ body {
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
 }
 
 /* Custom cursor for interactive elements */

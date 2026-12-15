@@ -189,6 +189,22 @@
   margin: 0;
 }
 
+@media (max-width: 768px) {
+  .about-container {
+    width: 92%;
+  }
+
+  .timeline-section {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 48px;
+  }
+
+  .timeline-column {
+    padding: 28px;
+  }
+}
+
 @media (max-width: 600px) {
   .about {
     padding: 20px 0 60px 0;

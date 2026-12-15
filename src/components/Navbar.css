@@ -79,6 +79,16 @@
   transition: all 0.3s ease;
 }
 
+@media (max-width: 1100px) {
+  .nav-container {
+    padding: 14px 40px;
+  }
+
+  .nav-menu {
+    gap: 24px;
+  }
+}
+
 @media (max-width: 900px) {
   .navbar {
     top: 10px;
@@ -89,6 +99,7 @@
   .nav-container {
     padding: 12px 16px;
     width: 100%;
+    justify-content: flex-end;
   }
 
   .nav-menu {
@@ -109,6 +120,8 @@
     visibility: hidden;
     transform: translateY(-10px);
     transition: all 0.3s ease;
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
   }
 
   .nav-menu.active {
@@ -120,10 +133,12 @@
   .nav-link {
     font-size: 16px;
     padding: 8px 0;
+    display: inline-block;
   }
 
   .hamburger {
     display: flex;
+    padding: 9px 6px;
   }
 
   .hamburger.active .bar:nth-child(1) {
